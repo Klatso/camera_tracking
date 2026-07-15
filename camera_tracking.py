@@ -32,8 +32,8 @@ while True:
         smiles = smile_cascade.detectMultiScale(roi_gray, scaleFactor=1.5,minNeighbors=12)
 
         for(sx, sy, sw, sh) in smiles:
-            cv2.rectangle(roi_color,(sx, sy), (sx + sw, sy + sh), (0,255,0), 2)
-            cv2.putText(frame,"Smile!", (x, y+h+30), cv2.FONT_HERSHEY_SIMPLEX,1,(0,255,0),2)
+            cv2.rectangle(roi_color,(sx, sy), (sx + sw, sy + sh), (175,255,0), 2)
+            cv2.putText(frame,"Smile!", (x, y+h+30), cv2.FONT_HERSHEY_SIMPLEX,1,(175,255,0),2)
 
         break
 
